@@ -1,0 +1,447 @@
+<title>企業の皆さまへ｜ハイテクノ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Archivo:wght@500;600;700&display=swap">
+<style>
+  :root{
+    --white:#ffffff;
+    --paper:#f5f7fa;
+    --paper2:#eef3f8;
+    --ink:#14202c;
+    --ink-soft:#39485a;
+    --muted:#5f6f7c;
+    --line:#e0e6ec;
+    --navy:#1f4e79;
+    --navy-d:#0f2f4f;
+    --navy-2:#2f6aa3;
+    --navy-soft:#eaf1f7;
+    --amber:#e79a2a;
+    --amber-soft:#fdf2dd;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(15,47,79,.05), 0 16px 34px -22px rgba(15,47,79,.30);
+    --shadow-lg:0 24px 50px -28px rgba(15,47,79,.45);
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--white);color:var(--ink);
+    font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  a{color:var(--navy);text-decoration:none}
+  h1,h2,h3,h4{font-family:"Zen Kaku Gothic New",sans-serif;margin:0;letter-spacing:.01em;text-wrap:balance}
+  p{margin:0}
+  .wrap{max-width:1080px;margin:0 auto;padding-inline:22px}
+  .eyebrow{font-family:"Archivo",sans-serif;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--navy-2)}
+  .en{font-family:"Archivo",sans-serif}
+  .num{font-family:"Archivo",sans-serif;font-variant-numeric:tabular-nums;font-weight:700}
+
+  /* header */
+  header.nav{position:relative;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+  header.nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+  .logo{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;color:var(--navy-d);letter-spacing:.02em;line-height:1.05}
+  .logo small{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:9px;letter-spacing:.24em;color:var(--muted);margin-top:2px}
+  header.nav nav{margin-left:auto;display:flex;gap:20px;align-items:center}
+  header.nav nav a{color:var(--ink-soft);font-size:13.5px;font-weight:700}
+  header.nav nav a:hover{color:var(--navy)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;border-radius:10px;padding:11px 20px;font-size:14px;line-height:1;cursor:pointer;transition:transform .12s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-p{background:var(--navy);color:#fff;box-shadow:0 8px 20px -10px rgba(31,78,121,.7)}
+  .btn-s{background:#fff;color:var(--navy-d);border:1px solid var(--line)}
+  .nav-cta{font-size:13px;padding:9px 15px}
+  @media (max-width:820px){header.nav nav .hide{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:
+      radial-gradient(58% 60% at 90% 0%, var(--navy-soft), transparent 70%),
+      linear-gradient(transparent 92%, rgba(31,78,121,.05) 92%) 0 0/26px 26px, var(--white)}
+  .hero .blob{position:absolute;right:-120px;top:-130px;width:470px;height:470px;border-radius:50%;
+    background:radial-gradient(closest-side, rgba(47,106,163,.16), transparent);z-index:0}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.06fr .94fr;gap:34px;align-items:center;padding-block:56px 60px}
+  .hero h1{font-weight:900;font-size:clamp(30px,5vw,47px);line-height:1.2;margin-top:14px}
+  .hero h1 em{font-style:normal;box-shadow:inset 0 -.34em 0 var(--amber-soft)}
+  .hero .sub{margin-top:18px;color:var(--ink-soft);font-size:17px;max-width:46ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .trust .t{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;box-shadow:var(--shadow)}
+  .trust .t b{font-family:"Archivo",sans-serif;font-size:14px;color:var(--navy-d)}
+  .trust .t span{font-size:11px;color:var(--muted)}
+  .hero-photo{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);aspect-ratio:16/11}
+  .hero-photo svg{display:block;width:100%;height:100%;object-fit:cover}
+  .hero-photo .cap{position:absolute;left:12px;bottom:12px;background:rgba(15,47,79,.55);color:#fff;font-size:11px;font-weight:700;padding:4px 11px;border-radius:8px}
+
+  /* section shell */
+  section{padding-block:60px}
+  .sec-head{max-width:62ch;margin-bottom:34px}
+  .sec-head h2{font-weight:900;font-size:clamp(23px,3.6vw,32px);line-height:1.35;margin-top:10px}
+  .sec-head p{margin-top:12px;color:var(--ink-soft)}
+  .band{background:var(--paper);border-block:1px solid var(--line)}
+
+  /* pains */
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .pain{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .pain .q{font-family:"Archivo",sans-serif;font-weight:700;color:var(--navy-2);font-size:13px}
+  .pain h3{font-size:17px;margin:10px 0 8px;line-height:1.5}
+  .pain p{color:var(--muted);font-size:14px}
+
+  /* services */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .svc .top{padding:20px 20px 16px;border-bottom:1px solid var(--line)}
+  .svc .top .en{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--navy-2);font-weight:600}
+  .svc .top h3{font-size:19px;margin-top:6px}
+  .svc .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .svc .bd p{color:var(--ink-soft);font-size:14px}
+  .svc ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+  .svc li{font-size:13.5px;color:var(--muted)}
+  .svc li::marker{color:var(--navy-2)}
+  .svc .when{margin-top:auto;background:var(--navy-soft);border-radius:10px;padding:10px 13px;font-size:12.5px;color:var(--navy-d);font-weight:700}
+  .svc.feat{border-color:var(--navy);box-shadow:var(--shadow-lg)}
+  .svc.feat .top{background:var(--navy);color:#fff}
+  .svc.feat .top .en{color:#a9caea}
+  .free{display:inline-flex;align-items:baseline;gap:6px;background:var(--amber-soft);border:1px solid #f0d9a4;border-radius:10px;padding:8px 12px;color:#7a4e00;font-weight:700;font-size:13px}
+  .free b{font-family:"Archivo";font-size:20px;color:var(--amber)}
+
+  /* compare table */
+  .cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14px}
+  .cmp th,.cmp td{padding:15px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  .cmp thead th{background:var(--paper2);font-family:"Zen Kaku Gothic New";font-weight:700;font-size:15px}
+  .cmp thead th:first-child{background:#fff}
+  .cmp tbody th{color:var(--muted);font-weight:700;white-space:nowrap}
+  .cmp td b{color:var(--navy-d)}
+  .cmp tr:last-child th,.cmp tr:last-child td{border-bottom:none}
+  .cmp-scroll{overflow-x:auto}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:st}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative;box-shadow:var(--shadow)}
+  .step::before{counter-increment:st;content:counter(st,decimal-leading-zero);font-family:"Archivo";font-weight:700;font-size:26px;color:var(--navy);opacity:.35;display:block;line-height:1}
+  .step h3{font-size:15.5px;margin:8px 0 6px}
+  .step p{color:var(--muted);font-size:13px}
+
+  /* reasons */
+  .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .reason{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .reason .ic{width:44px;height:44px;border-radius:12px;background:var(--navy-soft);display:grid;place-items:center;font-size:22px}
+  .reason h3{font-size:17px;margin:14px 0 8px}
+  .reason p{color:var(--muted);font-size:14px}
+
+  /* jobs/area */
+  .ja{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .ja .box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .ja h3{font-size:16px;margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{background:var(--navy-soft);color:var(--navy-d);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+
+  /* company */
+  .company{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center}
+  .company table{width:100%;border-collapse:collapse;font-size:14px}
+  .company th,.company td{text-align:left;padding:11px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  .company th{color:var(--muted);font-weight:700;white-space:nowrap;width:34%}
+  .lic-box{background:var(--navy-d);color:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-lg)}
+  .lic-box .eyebrow{color:#8fbde8}
+  .lic-box ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .lic-box li{display:flex;flex-direction:column;gap:2px;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:12px}
+  .lic-box li:last-child{border-bottom:none;padding-bottom:0}
+  .lic-box li b{font-size:15px}
+  .lic-box li span{font-family:"Archivo";font-size:13px;color:#a9caea;letter-spacing:.03em}
+
+  /* faq */
+  .faq{display:flex;flex-direction:column;gap:10px;max-width:820px}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 18px;box-shadow:var(--shadow)}
+  details[open]{border-color:var(--navy)}
+  summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:700;font-size:15.5px;display:flex;align-items:center;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"Q";font-family:"Archivo";font-weight:700;color:var(--navy);flex:none}
+  summary::after{content:"+";margin-left:auto;color:var(--navy);font-family:"Archivo";font-weight:700;font-size:20px}
+  details[open] summary::after{content:"–"}
+  details .a{padding:0 0 16px 26px;color:var(--ink-soft);font-size:14.5px}
+
+  /* cta */
+  .ctaband{background:radial-gradient(80% 120% at 85% 10%, rgba(47,106,163,.5), transparent 60%), linear-gradient(160deg,var(--navy-d),#1c4a72)}
+  .ctaband .wrap{padding-block:52px;color:#fff;text-align:center}
+  .ctaband h2{color:#fff;font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.4}
+  .ctaband p{color:#c6dcf0;margin-top:14px}
+  .ctaband .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px;align-items:center}
+  .ctaband .btn-p{background:#fff;color:var(--navy-d)}
+  .ctaband .tel{font-family:"Archivo";font-weight:700;font-size:26px;color:#fff}
+  .ctaband .tel small{display:block;font-family:"Noto Sans JP";font-size:12px;color:#a9caea;letter-spacing:.1em;font-weight:700}
+
+  footer.ft{background:#0a2338;color:#9fb6cd}
+  footer.ft .wrap{padding-block:34px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+  footer.ft b{color:#fff;font-family:"Zen Kaku Gothic New";font-weight:700}
+
+  @media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:40px 44px}.company{grid-template-columns:1fr}}
+  @media (max-width:720px){.pains,.services,.reasons,.ja{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+  .demo-flag{background:var(--amber);color:#3a2400;text-align:center;font-size:12px;font-weight:700;padding:7px 12px}
+  /* package switcher */
+  .pkgnav{position:sticky;top:0;z-index:30;background:var(--navy-d);display:flex;gap:6px;align-items:center;
+    padding:8px 14px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .pkgnav::-webkit-scrollbar{display:none}
+  .pkgnav .pk-lbl{font-family:"Archivo",sans-serif;font-weight:700;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+    color:rgba(255,255,255,.55);margin-right:2px;white-space:nowrap}
+  .pkgnav a{color:rgba(255,255,255,.82);font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px;white-space:nowrap}
+  .pkgnav a:hover{background:rgba(255,255,255,.14);color:#fff}
+  .pkgnav a.cur{background:#fff;color:var(--navy-d)}
+  /* mobile refinements */
+  @media (max-width:560px){
+    .wrap{padding-inline:18px}
+    body{font-size:15.5px}
+    section{padding-block:44px}
+    .sec-head{margin-bottom:24px}
+    .hero .wrap{padding-block:30px 36px;gap:22px}
+    .hero h1{font-size:29px}
+    .hero .sub{font-size:15.5px}
+    .logo{font-size:16px}
+    header.nav .wrap{gap:10px;height:auto;padding-block:12px}
+    .nav-cta{padding:9px 13px;font-size:12.5px}
+    .svc .top h3{font-size:18px}
+    .cmp th,.cmp td{padding:12px 13px}
+  }
+</style>
+
+<div class="demo-flag">これは提案用の完成見本です（写真はプレースホルダー・実制作時に撮影／素材へ差し替え）</div>
+<nav class="pkgnav" aria-label="提案ページ切り替え">
+  <span class="pk-lbl">提案デモ</span>
+  <a href="index.html">表紙</a>
+  <a href="proposal.html">提案</a>
+  <a class="cur" href="business.html">企業向け</a>
+  <a href="tokutei.html">特定技能</a>
+</nav>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="logo">有限会社ハイテクノ<small>Hi-Techno</small></div>
+    <nav>
+      <a class="hide" href="#services">サービス</a>
+      <a class="hide" href="#reasons">選ばれる理由</a>
+      <a class="hide" href="#flow">導入の流れ</a>
+      <a class="hide" href="#faq">よくある質問</a>
+      <a class="btn btn-p nav-cta" href="#contact">無料で相談する</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="blob"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">For Companies · 企業の皆さまへ</span>
+      <h1>採用の“困った”を、<br><em>地元の力</em>で解決する。</h1>
+      <p class="sub">人材派遣・有料職業紹介・特定技能サポート。飯田・下伊那で20年、現場を知るハイテクノが、御社に合った採用の形をご提案します。</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#contact">無料で相談する</a>
+        <a class="btn btn-s" href="#services">サービスを見る</a>
+      </div>
+      <div class="trust">
+        <div class="t"><b>Since 2003</b><span>地元で20年超</span></div>
+        <div class="t"><b>3つの許可</b><span>派遣・紹介・登録支援</span></div>
+        <div class="t"><b>飯田・下伊那</b><span>密着エリア</span></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <svg viewBox="0 0 520 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="担当者と企業が相談する様子">
+        <defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f8"/><stop offset="1" stop-color="#c2d7ea"/></linearGradient></defs>
+        <rect width="520" height="440" fill="url(#hg)"/>
+        <path d="M0,340 Q260,308 520,340 L520,440 L0,440Z" fill="#a7c5e0" opacity=".6"/>
+        <rect x="96" y="348" width="330" height="22" rx="8" fill="#7ea7cd" opacity=".7"/>
+        <g fill="#5a86ab"><circle cx="150" cy="210" r="42"/><path d="M78,352 Q78,258 150,258 Q222,258 222,352Z"/></g>
+        <g fill="#1f4e79"><circle cx="372" cy="222" r="46"/><path d="M296,356 Q296,252 372,252 Q448,252 448,356Z"/></g>
+      </svg>
+      <span class="cap">実写：担当者との相談風景</span>
+    </div>
+  </div>
+</div>
+
+<!-- PAINS -->
+<section id="pains">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Challenges</span>
+      <h2>採用について、こんなお困りごとはありませんか</h2>
+      <p>地方の現場ほど、人が採れない・続かない。ハイテクノは3つの手段を、状況に合わせて使い分けます。</p>
+    </div>
+    <div class="pains">
+      <div class="pain"><div class="q">01</div><h3>募集しても応募が集まらない</h3><p>求人広告を出しても反応が薄い。特に製造・食品・介護の現場人材が採れない。</p></div>
+      <div class="pain"><div class="q">02</div><h3>繁忙期・急な欠員に対応できない</h3><p>受注の波や欠員に、必要なときだけ人手を足したい。採用も教育も間に合わない。</p></div>
+      <div class="pain"><div class="q">03</div><h3>採用コストと手間を抑えたい</h3><p>広告費や面接の工数が重い。ミスマッチによる早期離職も避けたい。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2>3つのサービスを、ひとつの窓口で</h2>
+      <p>派遣・紹介・特定技能サポートを自社で保有。御社の課題に合わせて最適な組み合わせをご提案します。</p>
+    </div>
+    <div class="services">
+      <div class="svc">
+        <div class="top"><span class="en">Temporary Staffing</span><h3>人材派遣</h3></div>
+        <div class="bd">
+          <p>必要なときに、必要な人数を。雇用主はハイテクノなので、労務管理の手間がかかりません。</p>
+          <ul><li>繁忙期・急な欠員の増員に</li><li>採用・教育の工数を削減</li><li>製造・検査・食品などに対応</li></ul>
+          <div class="when">こんな時に → 変動する人手をすぐ埋めたい</div>
+        </div>
+      </div>
+      <div class="svc feat">
+        <div class="top"><span class="en">Placement</span><h3>有料職業紹介</h3></div>
+        <div class="bd">
+          <p>長期・正社員の採用に。貴社が直接雇用する形で、定着しやすい人材をご紹介します。</p>
+          <div class="free">採用決定まで<b>0円</b>／成功報酬型</div>
+          <ul><li>採用が決まるまで費用負担なし</li><li>広告・面接の工数を大幅に削減</li><li>ミスマッチのリスクを軽減</li></ul>
+          <div class="when">こんな時に → 長く働く人を正社員で採りたい</div>
+        </div>
+      </div>
+      <div class="svc">
+        <div class="top"><span class="en">Specified Skilled Worker</span><h3>特定技能サポート</h3></div>
+        <div class="bd">
+          <p>登録支援機関として、外国人材の受け入れ〜定着まで代行。介護・製造の人手不足に新しい選択肢を。</p>
+          <ul><li>在留手続き・支援計画を代行</li><li>生活立ち上げ・定着まで伴走</li><li>介護／工業製品／食品製造に対応</li></ul>
+          <div class="when">こんな時に → 中長期で人材基盤をつくりたい</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section id="compare">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Staffing vs Placement</span>
+      <h2>「派遣」と「紹介」、どちらが合う？</h2>
+      <p>迷ったらご相談ください。御社の状況に合わせて、最適な形をご提案します。</p>
+    </div>
+    <div class="cmp-scroll">
+      <table class="cmp">
+        <thead><tr><th></th><th>人材派遣</th><th>有料職業紹介</th></tr></thead>
+        <tbody>
+          <tr><th>雇用主</th><td>ハイテクノ</td><td><b>貴社</b>（直接雇用）</td></tr>
+          <tr><th>費用の発生</th><td>就業期間中の派遣料金（時給ベース）</td><td><b>採用決定時のみ</b>の紹介手数料（成功報酬）</td></tr>
+          <tr><th>向いているケース</th><td>繁忙期・欠員など変動する人手</td><td>長期・正社員での採用</td></tr>
+          <tr><th>労務管理</th><td>ハイテクノが担当</td><td>採用後は貴社が担当</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section id="reasons" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Why Hi-Techno</span>
+      <h2>ハイテクノが選ばれる理由</h2>
+    </div>
+    <div class="reasons">
+      <div class="reason"><div class="ic">📍</div><h3>地域に密着して20年</h3><p>2003年から飯田・下伊那で営業。地域の雇用事情や条件を踏まえたご提案ができます。</p></div>
+      <div class="reason"><div class="ic">🤝</div><h3>派遣・紹介・支援をワンストップ</h3><p>3つの許可を自社保有。状況に応じて手段を組み合わせ、窓口ひとつで完結します。</p></div>
+      <div class="reason"><div class="ic">🛠️</div><h3>現場を知るから、ミスマッチが少ない</h3><p>製造・検査・食品・介護の現場を熟知。定着しやすいマッチングにつなげます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Flow</span>
+      <h2>ご依頼の流れ</h2>
+      <p>お問い合わせから就業開始まで、担当者がスピーディーに対応します。</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>お問い合わせ・無料相談</h3><p>お電話またはフォームから。現状の課題をお聞かせください。</p></div>
+      <div class="step"><h3>ヒアリング・ご提案</h3><p>職種・人数・時期を確認し、派遣／紹介／特定技能から最適な方法をご提案。</p></div>
+      <div class="step"><h3>人材のご紹介・お見積り</h3><p>条件に合う人材と、明確なお見積りをご提示します。</p></div>
+      <div class="step"><h3>就業開始・フォロー</h3><p>就業後も定期的にフォロー。長く働ける環境づくりを支えます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOBS / AREA -->
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Fields &amp; Area</span>
+      <h2>対応職種・エリア</h2>
+    </div>
+    <div class="ja">
+      <div class="box">
+        <h3>対応できる主な職種</h3>
+        <div class="chips">
+          <span>電子機器の組立・検査</span><span>プリント基板検査</span><span>機械・金属加工</span>
+          <span>自動車部品の製造</span><span>家電製品の組立</span><span>食品・惣菜の製造</span>
+          <span>医療食の製造・包装</span><span>介護</span>
+        </div>
+      </div>
+      <div class="box">
+        <h3>対応エリア</h3>
+        <div class="chips">
+          <span>飯田市</span><span>下伊那郡 全域</span><span>高森町</span><span>阿智村</span>
+          <span>下條村</span><span>近隣地域はご相談</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY -->
+<section id="company">
+  <div class="wrap company">
+    <div>
+      <div class="sec-head" style="margin-bottom:16px"><span class="eyebrow">Company</span><h2>会社情報</h2></div>
+      <table>
+        <tr><th>社名</th><td>有限会社 ハイテクノ</td></tr>
+        <tr><th>所在地</th><td>〒395-0804 長野県飯田市鼎名古熊2613-1</td></tr>
+        <tr><th>TEL</th><td><span class="en">0265-56-0380</span></td></tr>
+        <tr><th>設立</th><td>2003年（平成15年）8月</td></tr>
+        <tr><th>代表者</th><td>取締役社長　平岩 隆志</td></tr>
+        <tr><th>資本金</th><td>1,000万円</td></tr>
+      </table>
+    </div>
+    <div class="lic-box">
+      <span class="eyebrow">Licenses · 許可事業</span>
+      <ul>
+        <li><b>労働者派遣事業</b><span>派20-300116</span></li>
+        <li><b>有料職業紹介事業</b><span>20-ユ-300153</span></li>
+        <li><b>登録支援機関</b><span>25登-012665</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="band">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">FAQ</span><h2>よくあるご質問</h2></div>
+    <div class="faq">
+      <details open><summary>費用はどのくらいかかりますか？</summary><div class="a">サービスにより異なります。有料職業紹介は「採用が決まるまで費用0円」の成功報酬型。人材派遣は就業期間中の派遣料金（時給ベース）です。まずは無料でお見積りします。</div></details>
+      <details><summary>急ぎで人手が欲しいのですが、対応できますか？</summary><div class="a">まずはお電話ください。登録スタッフの中から、最短でご提案できる人材を探します。</div></details>
+      <details><summary>1名からでも相談できますか？</summary><div class="a">はい。1名から承ります。人数・期間・職種に合わせて柔軟にご提案します。</div></details>
+      <details><summary>派遣と紹介、どちらがよいか分かりません。</summary><div class="a">状況をお聞きした上で、最適な方法（組み合わせを含む）をご提案します。上の比較表もご参照ください。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="ctaband" id="contact">
+  <div class="wrap">
+    <h2>まずは、無料でご相談ください。</h2>
+    <p>「こんな人が欲しい」の段階で構いません。地域の現場を知る担当が、御社に合った採用の形をご提案します。</p>
+    <div class="cta">
+      <a class="btn btn-p" href="#contact">相談フォームへ</a>
+      <div class="tel">0265-56-0380<small>受付 平日 9:00–18:00</small></div>
+    </div>
+  </div>
+</div>
+
+<footer class="ft">
+  <div class="wrap">
+    <div><b>有限会社ハイテクノ</b>（Hi-Techno）<br>長野県飯田市鼎名古熊2613-1</div>
+    <div>労働者派遣 派20-300116 ／ 有料職業紹介 20-ユ-300153 ／ 登録支援機関 25登-012665</div>
+  </div>
+</footer>

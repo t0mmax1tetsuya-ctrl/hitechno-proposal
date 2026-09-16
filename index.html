@@ -1,0 +1,134 @@
+<title>ハイテクノ Web提案トップ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Archivo:wght@500;600;700&display=swap">
+<style>
+  :root{
+    --white:#ffffff;--paper:#f5f7fa;--ink:#14202c;--ink-soft:#39485a;--muted:#5f6f7c;
+    --line:#e0e6ec;--navy:#1f4e79;--navy-d:#0f2f4f;--navy-2:#2f6aa3;--navy-soft:#eaf1f7;
+    --teal:#0e7c72;--green:#2f6b45;
+    --radius:16px;--shadow:0 1px 2px rgba(15,47,79,.05), 0 16px 34px -22px rgba(15,47,79,.30);
+    --shadow-lg:0 24px 50px -28px rgba(15,47,79,.45);color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:
+      radial-gradient(60% 40% at 100% 0%, var(--navy-soft), transparent 70%),
+      linear-gradient(transparent 92%, rgba(31,78,121,.05) 92%) 0 0/26px 26px, var(--white);
+    color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Zen Kaku Gothic New",sans-serif;margin:0;letter-spacing:.01em;text-wrap:balance}
+  p{margin:0}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding-inline:22px}
+  .eyebrow{font-family:"Archivo",sans-serif;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--navy-2)}
+
+  header{padding-block:44px 30px}
+  .logo{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;color:var(--navy-d);letter-spacing:.02em;line-height:1.05}
+  .logo small{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:9px;letter-spacing:.24em;color:var(--muted);margin-top:2px}
+  .hero{padding-top:8px}
+  .hero h1{font-weight:900;font-size:clamp(28px,5.4vw,44px);line-height:1.25;margin-top:16px}
+  .hero .sub{margin-top:16px;color:var(--ink-soft);font-size:17px;max-width:58ch}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .meta span{font-family:"Archivo",sans-serif;font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:#fff}
+
+  section{padding-block:26px 56px}
+  .sec-lbl{margin:14px 0 16px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px;font-weight:700}
+  .sec-lbl::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .14s ease, box-shadow .14s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .card .thumb{aspect-ratio:16/8;position:relative;display:flex;align-items:flex-end;padding:16px}
+  .card .thumb .pill{font-family:"Archivo",sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:#fff;background:rgba(15,32,48,.34);padding:4px 10px;border-radius:8px}
+  .card .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card .bd h3{font-size:19px}
+  .card .bd p{color:var(--muted);font-size:14px}
+  .card .go{margin-top:auto;padding-top:8px;font-weight:700;font-size:14px;color:var(--navy);display:flex;align-items:center;gap:6px}
+  .card .go .ar{font-family:"Archivo";font-weight:700}
+  .full{grid-column:1/-1}
+  .thumb.tNavy{background:linear-gradient(135deg,#1f4e79,#2f6aa3)}
+  .thumb.tTeal{background:linear-gradient(135deg,#0e7c72,#0d9488)}
+  .thumb.tSlate{background:linear-gradient(135deg,#334a5e,#4a6377)}
+  .thumb .big{position:absolute;right:16px;top:14px;font-family:"Zen Kaku Gothic New";font-weight:900;color:rgba(255,255,255,.9);font-size:22px}
+
+  .note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);
+    color:var(--ink-soft);font-size:14px;display:flex;gap:12px;align-items:flex-start;margin-top:8px}
+  .note b{color:var(--navy-d)}
+  .note .ic{flex:none;font-size:20px;line-height:1}
+
+  footer{border-top:1px solid var(--line);margin-top:14px}
+  footer .wrap{padding-block:24px 40px;color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer b{font-family:"Zen Kaku Gothic New";font-weight:700;color:var(--ink-soft)}
+
+  @media (max-width:640px){
+    .cards{grid-template-columns:1fr}
+    header{padding-block:32px 22px}
+    .hero .sub{font-size:15.5px}
+    body{font-size:15.5px}
+    section{padding-block:20px 44px}
+  }
+</style>
+
+<header>
+  <div class="wrap">
+    <div class="logo">有限会社ハイテクノ<small>Hi-Techno · Web Proposal</small></div>
+    <div class="hero">
+      <span class="eyebrow">Website Renewal Proposal</span>
+      <h1>飯田・下伊那の人材サービスを、<br>「採用したい会社」にも届くサイトへ。</h1>
+      <p class="sub">現行サイトの強み（派遣・有料職業紹介・登録支援機関の3許可）を活かし、企業向け・特定技能・介護の入口を新設するリニューアル提案です。下の各ページはスマホでもご覧いただけます。</p>
+      <div class="meta"><span>2026.09.16</span><span>対象 · hi-techno.jp</span><span>Draft v1</span></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+
+    <div class="sec-lbl">01 ── 考え方</div>
+    <div class="cards">
+      <a class="card full" href="proposal.html">
+        <div class="thumb tSlate"><span class="big">提案</span><span class="pill">Analysis &amp; Direction</span></div>
+        <div class="bd">
+          <h3>提案の全体像（分析・方針）</h3>
+          <p>現状の課題、競合ポジショニング、新しいサイト構成、デザイン方向性（白×実写×やわらかい背景）をまとめた提案ページ。</p>
+          <span class="go">開く <span class="ar">→</span></span>
+        </div>
+      </a>
+    </div>
+
+    <div class="sec-lbl">02 ── ページ完成見本（クリックで実際の画面）</div>
+    <div class="cards">
+      <a class="card" href="business.html">
+        <div class="thumb tNavy"><span class="big">企業</span><span class="pill">For Companies</span></div>
+        <div class="bd">
+          <h3>企業の皆さまへ</h3>
+          <p>派遣・有料職業紹介・特定技能の3サービス、成功報酬、導入の流れ。白×ネイビー。</p>
+          <span class="go">見本を開く <span class="ar">→</span></span>
+        </div>
+      </a>
+      <a class="card" href="tokutei.html">
+        <div class="thumb tTeal"><span class="big">特定技能</span><span class="pill">Skilled Worker</span></div>
+        <div class="bd">
+          <h3>特定技能・外国人材</h3>
+          <p>登録支援機関としての支援内容、対応分野、受け入れの流れ。白×ティール。</p>
+          <span class="go">見本を開く <span class="ar">→</span></span>
+        </div>
+      </a>
+    </div>
+
+    <div class="note">
+      <span class="ic">📷</span>
+      <div>各ページの人物写真は<b>配置イメージ（プレースホルダー）</b>です。実制作では、現場・スタッフの撮影、または素材写真に差し替えます。文言・色・分野も御社の実態に合わせて調整します。</div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>有限会社ハイテクノ</b>（Hi-Techno）／ 長野県飯田市鼎名古熊2613-1</div>
+    <div>Web リニューアル提案 · draft v1</div>
+  </div>
+</footer>
