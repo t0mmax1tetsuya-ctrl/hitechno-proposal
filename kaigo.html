@@ -1,0 +1,293 @@
+<title>介護のお仕事｜ハイテクノ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700&family=Archivo:wght@500;600;700&display=swap">
+<style>
+  :root{
+    --white:#ffffff;--paper:#f4f9f6;--paper2:#e9f3ec;--ink:#17271d;--ink-soft:#35483c;--muted:#5d6f63;
+    --line:#d9e6dd;--green:#2f6b45;--green-d:#1d4a2f;--green-2:#3f8a57;--green-soft:#e7f2ea;
+    --amber:#cf8a39;--amber-soft:#f6ecdc;
+    --radius:16px;--shadow:0 1px 2px rgba(23,59,37,.05), 0 16px 34px -22px rgba(23,59,37,.28);
+    --shadow-lg:0 24px 50px -28px rgba(23,59,37,.42);color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--white);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  a{color:var(--green);text-decoration:none}
+  h1,h2,h3,h4{font-family:"Zen Kaku Gothic New",sans-serif;margin:0;letter-spacing:.01em;text-wrap:balance}
+  p{margin:0}
+  .wrap{max-width:1080px;margin:0 auto;padding-inline:22px}
+  .eyebrow{font-family:"Archivo",sans-serif;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--green-2)}
+
+  .demo-flag{background:var(--amber);color:#3a2400;text-align:center;font-size:12px;font-weight:700;padding:7px 12px}
+  .pkgnav{position:sticky;top:0;z-index:30;background:var(--green-d);display:flex;gap:6px;align-items:center;padding:8px 14px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .pkgnav::-webkit-scrollbar{display:none}
+  .pkgnav .pk-lbl{font-family:"Archivo",sans-serif;font-weight:700;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-right:2px;white-space:nowrap}
+  .pkgnav a{color:rgba(255,255,255,.82);font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px;white-space:nowrap}
+  .pkgnav a:hover{background:rgba(255,255,255,.14);color:#fff}
+  .pkgnav a.cur{background:#fff;color:var(--green-d)}
+
+  header.nav{position:relative;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+  header.nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+  .logo{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;color:var(--green-d);letter-spacing:.02em;line-height:1.05}
+  .logo small{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:9px;letter-spacing:.24em;color:var(--muted);margin-top:2px}
+  header.nav nav{margin-left:auto;display:flex;gap:20px;align-items:center}
+  header.nav nav a{color:var(--ink-soft);font-size:13.5px;font-weight:700}
+  header.nav nav a:hover{color:var(--green)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;border-radius:10px;padding:11px 20px;font-size:14px;line-height:1;cursor:pointer;transition:transform .12s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-p{background:var(--green);color:#fff;box-shadow:0 8px 20px -10px rgba(47,107,69,.7)}
+  .btn-s{background:#fff;color:var(--green-d);border:1px solid var(--line)}
+  .btn-line{background:#06c755;color:#fff}
+  .nav-cta{font-size:13px;padding:9px 15px}
+  @media (max-width:820px){header.nav nav .hide{display:none}}
+
+  .hero{position:relative;overflow:hidden;background:radial-gradient(58% 60% at 90% 0%, var(--green-soft), transparent 70%),linear-gradient(transparent 92%, rgba(47,107,69,.05) 92%) 0 0/26px 26px, var(--white)}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.04fr .96fr;gap:34px;align-items:center;padding-block:52px 56px}
+  .hero h1{font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(28px,4.8vw,44px);line-height:1.3;margin-top:14px}
+  .hero h1 em{font-style:normal;color:var(--green)}
+  .hero .sub{margin-top:18px;color:var(--ink-soft);font-size:17px;max-width:46ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .trust .t{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;box-shadow:var(--shadow)}
+  .trust .t b{font-size:14px;color:var(--green-d)}
+  .trust .t span{font-size:11px;color:var(--muted)}
+  .hero-photo{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);aspect-ratio:16/11}
+  .hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
+  .hero-photo .cap{position:absolute;left:12px;bottom:12px;background:rgba(23,59,37,.5);color:#fff;font-size:11px;font-weight:700;padding:4px 11px;border-radius:8px}
+
+  section{padding-block:56px}
+  .sec-head{max-width:62ch;margin-bottom:30px}
+  .sec-head h2{font-weight:900;font-size:clamp(23px,3.6vw,32px);line-height:1.35;margin-top:10px}
+  .sec-head p{margin-top:12px;color:var(--ink-soft)}
+  .band{background:var(--paper);border-block:1px solid var(--line)}
+
+  .ease{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .ec{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .ec .q{font-weight:700;color:var(--muted);font-size:14px}
+  .ec h3{font-size:18px;margin:8px 0 8px;color:var(--green-d)}
+  .ec p{color:var(--ink-soft);font-size:14px}
+
+  .types{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .type{display:grid;grid-template-columns:120px 1fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .type .ph{position:relative}
+  .type .ph img{width:100%;height:100%;object-fit:cover;display:block}
+  .type .ph.c1{background:linear-gradient(135deg,#3f8a57,#2f6b45)}
+  .type .bd{padding:16px 18px}
+  .type .bd h3{font-size:16.5px}
+  .type .bd p{color:var(--muted);font-size:13.5px;margin-top:6px}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{background:var(--green-soft);color:var(--green-d);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+
+  .path{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);counter-reset:pt}
+  .pstep{padding:20px 18px;border-right:1px solid var(--line);position:relative}
+  .pstep:last-child{border-right:none}
+  .pstep::before{counter-increment:pt;content:"STEP " counter(pt);font-family:"Archivo";font-weight:700;font-size:11px;letter-spacing:.08em;color:var(--green-2)}
+  .pstep h3{font-size:15.5px;margin:8px 0 6px}
+  .pstep p{color:var(--muted);font-size:12.5px}
+  .pstep.hi{background:var(--green-soft)}
+
+  .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .reason{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .reason .ic{width:44px;height:44px;border-radius:12px;background:var(--green-soft);display:grid;place-items:center;font-size:22px}
+  .reason h3{font-size:17px;margin:14px 0 8px}
+  .reason p{color:var(--muted);font-size:14px}
+
+  .voices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+  .voice p{font-size:14px;color:var(--ink-soft)}
+  .voice .who{display:flex;align-items:center;gap:10px;margin-top:auto}
+  .voice .av{width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+  .voice .who b{font-size:13.5px}.voice .who span{font-size:12px;color:var(--muted);display:block}
+
+  .faq{display:flex;flex-direction:column;gap:10px;max-width:820px}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 18px;box-shadow:var(--shadow)}
+  details[open]{border-color:var(--green)}
+  summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:700;font-size:15.5px;display:flex;align-items:center;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"Q";font-family:"Archivo";font-weight:700;color:var(--green);flex:none}
+  summary::after{content:"+";margin-left:auto;color:var(--green);font-family:"Archivo";font-weight:700;font-size:20px}
+  details[open] summary::after{content:"–"}
+  details .a{padding:0 0 16px 26px;color:var(--ink-soft);font-size:14.5px}
+
+  .ctaband{background:radial-gradient(80% 120% at 85% 10%, rgba(63,138,87,.5), transparent 60%), linear-gradient(160deg,var(--green-d),#2f6b45)}
+  .ctaband .wrap{padding-block:52px;color:#fff;text-align:center}
+  .ctaband h2{color:#fff;font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.4}
+  .ctaband p{color:#cce7d6;margin-top:14px}
+  .ctaband .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px;align-items:center}
+  .ctaband .btn-p{background:#fff;color:var(--green-d)}
+  .ctaband .tel{font-family:"Archivo";font-weight:700;font-size:26px;color:#fff}
+  .ctaband .tel small{display:block;font-family:"Noto Sans JP";font-size:12px;color:#a9d4ba;letter-spacing:.1em;font-weight:700}
+
+  footer.ft{background:#0d2a1b;color:#9fc0ac}
+  footer.ft .wrap{padding-block:34px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+  footer.ft b{color:#fff;font-family:"Zen Kaku Gothic New";font-weight:700}
+
+  @media (max-width:900px){.path{grid-template-columns:repeat(2,1fr)}.pstep{border-bottom:1px solid var(--line)}}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:38px 42px}}
+  @media (max-width:720px){.ease,.types,.reasons,.voices{grid-template-columns:1fr}.path{grid-template-columns:1fr}}
+  @media (max-width:560px){
+    .wrap{padding-inline:18px}body{font-size:15.5px}section{padding-block:44px}
+    .hero h1{font-size:27px}.hero .sub{font-size:15.5px}.logo{font-size:16px}
+    header.nav .wrap{gap:10px;height:auto;padding-block:12px}.nav-cta{padding:9px 13px;font-size:12.5px}
+  }
+</style>
+
+<div class="demo-flag">これは提案用の完成見本です（写真はイメージ・実制作時に差し替え可）</div>
+<nav class="pkgnav" aria-label="提案ページ切り替え">
+  <span class="pk-lbl">提案デモ</span>
+  <a href="index.html">表紙</a>
+  <a href="proposal.html">提案</a>
+  <a href="business.html">企業向け</a>
+  <a href="kyushoku.html">求職者向け</a>
+  <a href="tokutei.html">特定技能</a>
+  <a class="cur" href="kaigo.html">介護</a>
+</nav>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="logo">有限会社ハイテクノ<small>Hi-Techno</small></div>
+    <nav>
+      <a class="hide" href="#types">介護のお仕事</a>
+      <a class="hide" href="#path">資格・キャリア</a>
+      <a class="hide" href="kyushoku.html">その他の求人</a>
+      <a class="btn btn-p nav-cta" href="#contact">LINEで相談</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Care &amp; Medical · 介護のお仕事</span>
+      <h1>介護の仕事、地元で、<br><em>いい人と、いい職場</em>で。</h1>
+      <p class="sub">資格が無くても大丈夫。働き方の相談から、あなたのペースで。地元を知る担当が、職場選びから就業後まで伴走します。</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#types">お仕事を見る</a>
+        <a class="btn btn-line" href="#contact">LINEで相談</a>
+      </div>
+      <div class="trust">
+        <div class="t"><b>無資格OK</b><span>未経験から</span></div>
+        <div class="t"><b>資格取得支援</b><span>キャリアも応援</span></div>
+        <div class="t"><b>働き方いろいろ</b><span>日勤・扶養内も</span></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/hero-kaigo.jpg" alt="介護スタッフと利用者">
+      <span class="cap">※イメージ写真</span>
+    </div>
+  </div>
+</div>
+
+<!-- EASE (不安解消) -->
+<section id="ease">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Don't worry</span><h2>こんな不安、ありませんか？ ── 大丈夫です</h2></div>
+    <div class="ease">
+      <div class="ec"><div class="q">「資格がない…」</div><h3>無資格・未経験からOK</h3><p>まずは生活のサポートから。働きながら資格取得を目指せる職場もご紹介します。</p></div>
+      <div class="ec"><div class="q">「ブランクがある…」</div><h3>久しぶりの復帰も歓迎</h3><p>以前の経験を活かして、無理のないペースで。職場の雰囲気も事前にお伝えします。</p></div>
+      <div class="ec"><div class="q">「夜勤はちょっと…」</div><h3>日勤のみ・扶養内も相談可</h3><p>生活に合わせた働き方を一緒に探します。希望を遠慮なくお聞かせください。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES -->
+<section id="types" class="band">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Work styles</span><h2>介護のお仕事いろいろ</h2><p>施設の種類や働き方はさまざま。あなたに合った職場を一緒に選びます。</p></div>
+    <div class="types">
+      <div class="type">
+        <div class="ph"><img src="img/field-kaigo.jpg" alt="施設介護"></div>
+        <div class="bd"><h3>施設での介護（特養・老健）</h3><p>食事・入浴・移動などの生活サポート。チームで支える安心の環境。</p></div>
+      </div>
+      <div class="type">
+        <div class="ph c1"></div>
+        <div class="bd"><h3>デイサービス（通所）</h3><p>日中のレクリエーションや機能訓練のサポート。日勤中心で働きやすい。</p></div>
+      </div>
+      <div class="type">
+        <div class="ph c1"></div>
+        <div class="bd"><h3>グループホーム</h3><p>少人数のアットホームな環境。一人ひとりに寄り添うケア。</p></div>
+      </div>
+      <div class="type">
+        <div class="ph c1"></div>
+        <div class="bd"><h3>生活サポート補助（無資格可）</h3><p>配膳・見守り・環境整備など、資格が無くても始められるお仕事。</p></div>
+      </div>
+    </div>
+    <div style="margin-top:14px"><div class="chips">
+      <span>日勤のみ</span><span>夜勤専従</span><span>扶養内</span><span>パート</span><span>正社員</span><span>Wワーク相談可</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- PATH (資格) -->
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Career path</span><h2>資格とキャリアの道すじ</h2><p>無資格スタートから、働きながら国家資格まで。取得支援のある職場をご紹介します。</p></div>
+    <div class="path">
+      <div class="pstep hi"><h3>無資格・未経験</h3><p>生活サポート補助から。まずは現場に慣れることから始められます。</p></div>
+      <div class="pstep"><h3>介護職員初任者研修</h3><p>介護の基礎資格。取得支援のある職場なら働きながら目指せます。</p></div>
+      <div class="pstep"><h3>実務者研修</h3><p>より専門的なケアへ。介護福祉士受験の要件にもなります。</p></div>
+      <div class="pstep"><h3>介護福祉士（国家資格）</h3><p>キャリアと収入アップへ。長く安定して働ける道が広がります。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Why Hi-Techno</span><h2>ハイテクノで介護を始める理由</h2></div>
+    <div class="reasons">
+      <div class="reason"><div class="ic">🌿</div><h3>あなたのペースを尊重</h3><p>無理に夜勤や正社員を勧めません。生活に合う働き方から一緒に考えます。</p></div>
+      <div class="reason"><div class="ic">📍</div><h3>地元の職場に詳しい</h3><p>飯田・下伊那の施設の雰囲気や人間関係まで把握。ミスマッチを防ぎます。</p></div>
+      <div class="reason"><div class="ic">🤝</div><h3>就業後も伴走</h3><p>困ったときは担当が間に入って調整。長く続けられるよう支えます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Voices</span><h2>介護で働くスタッフの声</h2><p>※内容は紹介用のサンプルです。実制作時に実際の声へ差し替えます。</p></div>
+    <div class="voices">
+      <div class="voice"><p>「無資格から始めて、今は初任者研修まで取れました。働きながら学べる職場を紹介してもらえて感謝しています。」</p><div class="who"><div class="av">K</div><div><b>Kさん・40代</b><span>特養／未経験スタート</span></div></div></div>
+      <div class="voice"><p>「子育てと両立できるよう、日勤のみのデイサービスを提案してもらいました。利用者さんの笑顔が毎日の励みです。」</p><div class="who"><div class="av">S</div><div><b>Sさん・30代</b><span>デイサービス／扶養内</span></div></div></div>
+      <div class="voice"><p>「ブランクがあって不安でしたが、職場の雰囲気を事前に教えてもらえたので安心して復帰できました。」</p><div class="who"><div class="av">Y</div><div><b>Yさん・50代</b><span>グループホーム／復職</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="band">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">FAQ</span><h2>よくあるご質問</h2></div>
+    <div class="faq">
+      <details open><summary>資格が無くても働けますか？</summary><div class="a">はい。生活サポート補助など、無資格から始められるお仕事があります。働きながら資格取得を目指せる職場もご紹介します。</div></details>
+      <details><summary>夜勤なし・扶養内で働けますか？</summary><div class="a">日勤のみ・扶養内・短時間など、生活に合わせた働き方を一緒に探します。まずはご希望をお聞かせください。</div></details>
+      <details><summary>ブランクがあっても大丈夫ですか？</summary><div class="a">もちろんです。復帰しやすい職場や、以前の経験を活かせるお仕事をご提案します。</div></details>
+      <details><summary>資格取得の支援はありますか？</summary><div class="a">資格取得支援のある職場をご紹介できます。初任者研修から介護福祉士まで、キャリアのご相談も承ります。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="ctaband" id="contact">
+  <div class="wrap">
+    <h2>介護のお仕事、まずは相談から。</h2>
+    <p>「自分にできるかな」の段階で大丈夫。地元を知る担当が、あなたに合う職場と働き方を一緒に探します。</p>
+    <div class="cta">
+      <a class="btn btn-p" href="#contact">お仕事を相談する</a>
+      <a class="btn btn-line" href="#contact">LINEで相談</a>
+      <div class="tel">0265-56-0380<small>受付 平日 9:00–18:00</small></div>
+    </div>
+  </div>
+</div>
+
+<footer class="ft">
+  <div class="wrap">
+    <div><b>有限会社ハイテクノ</b>（Hi-Techno）<br>長野県飯田市鼎名古熊2613-1</div>
+    <div>労働者派遣 派20-300116 ／ 有料職業紹介 20-ユ-300153 ／ 登録支援機関 25登-012665</div>
+  </div>
+</footer>
