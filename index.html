@@ -52,6 +52,10 @@
   .thumb.tTeal{background:linear-gradient(135deg,#0e7c72,#0d9488)}
   .thumb.tSlate{background:linear-gradient(135deg,#334a5e,#4a6377)}
   .thumb .big{position:absolute;right:16px;top:14px;font-family:"Zen Kaku Gothic New";font-weight:900;color:rgba(255,255,255,.9);font-size:22px}
+  .card .thumb.photo{background-size:cover;background-position:center}
+  .card .thumb.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,32,48,.12),rgba(15,32,48,.58))}
+  .card .thumb .big{z-index:2}
+  .card .thumb .pill{position:relative;z-index:2}
 
   .note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);
     color:var(--ink-soft);font-size:14px;display:flex;gap:12px;align-items:flex-start;margin-top:8px}
@@ -101,7 +105,7 @@
     <div class="sec-lbl">02 ── ページ完成見本（クリックで実際の画面）</div>
     <div class="cards">
       <a class="card" href="business.html">
-        <div class="thumb tNavy"><span class="big">企業</span><span class="pill">For Companies</span></div>
+        <div class="thumb tNavy photo" style="background-image:url(img/hero-business.jpg)"><span class="big">企業</span><span class="pill">For Companies</span></div>
         <div class="bd">
           <h3>企業の皆さまへ</h3>
           <p>派遣・有料職業紹介・特定技能の3サービス、成功報酬、導入の流れ。白×ネイビー。</p>
@@ -109,7 +113,7 @@
         </div>
       </a>
       <a class="card" href="tokutei.html">
-        <div class="thumb tTeal"><span class="big">特定技能</span><span class="pill">Skilled Worker</span></div>
+        <div class="thumb tTeal photo" style="background-image:url(img/hero-tokutei.jpg)"><span class="big">特定技能</span><span class="pill">Skilled Worker</span></div>
         <div class="bd">
           <h3>特定技能・外国人材</h3>
           <p>登録支援機関としての支援内容、対応分野、受け入れの流れ。白×ティール。</p>

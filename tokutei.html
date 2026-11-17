@@ -74,7 +74,7 @@
   .trust .t span{font-size:11px;color:var(--muted)}
   .hero-photo{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
     border:1px solid var(--line);aspect-ratio:16/11}
-  .hero-photo svg{display:block;width:100%;height:100%;object-fit:cover}
+  .hero-photo svg,.hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
   .hero-photo .cap{position:absolute;left:12px;bottom:12px;background:rgba(13,59,70,.55);
     color:#fff;font-size:11px;font-weight:700;padding:4px 11px;border-radius:8px}
 
@@ -107,7 +107,7 @@
   .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .field{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
   .field .ph{aspect-ratio:16/9;position:relative}
-  .field .ph svg{width:100%;height:100%;display:block}
+  .field .ph svg,.field .ph img{width:100%;height:100%;display:block;object-fit:cover}
   .field .bd{padding:18px}
   .field .bd h3{font-size:18px}
   .field .bd .tag{font-family:"Archivo";font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-2)}
@@ -216,7 +216,7 @@
   }
 </style>
 
-<div class="demo-flag">これは提案用の完成見本です（写真はプレースホルダー・実制作時に撮影／素材へ差し替え）</div>
+<div class="demo-flag">これは提案用の完成見本です（写真はイメージ・実制作時に差し替え可）</div>
 <nav class="pkgnav" aria-label="提案ページ切り替え">
   <span class="pk-lbl">提案デモ</span>
   <a href="index.html">表紙</a>
@@ -258,18 +258,8 @@
       </div>
     </div>
     <div class="hero-photo">
-      <svg viewBox="0 0 520 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="現場で働く多様なスタッフのイメージ">
-        <defs>
-          <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4f2"/><stop offset="1" stop-color="#b6ded7"/></linearGradient>
-        </defs>
-        <rect width="520" height="440" fill="url(#hg)"/>
-        <path d="M0,120 L70,80 L140,120 L210,80 L280,120 L350,80 L420,120 L490,80 L520,96 L520,150 L0,150Z" fill="#9dd0c8" opacity=".4"/>
-        <path d="M0,350 Q260,315 520,350 L520,440 L0,440Z" fill="#96ccc4" opacity=".6"/>
-        <g fill="#5aa79e"><circle cx="120" cy="228" r="40"/><path d="M50,398 Q50,300 120,300 Q190,300 190,398Z"/></g>
-        <g fill="#8cc3bb"><circle cx="405" cy="232" r="38"/><path d="M338,400 Q338,306 405,306 Q472,306 472,400Z"/></g>
-        <g fill="#0e7c72"><circle cx="262" cy="204" r="46"/><path d="M182,404 Q182,290 262,290 Q342,290 342,404Z"/></g>
-      </svg>
-      <span class="cap">実写：現場で働くスタッフ</span>
+      <img src="img/hero-tokutei.jpg" alt="現場で働く多様なスタッフ">
+      <span class="cap">※イメージ写真</span>
     </div>
   </div>
 </div>
@@ -318,15 +308,15 @@
     </div>
     <div class="fields">
       <div class="field">
-        <div class="ph"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-label="介護の現場"><rect width="320" height="180" fill="#e6f2ee"/><path d="M0,140 Q160,124 320,140 L320,180 L0,180Z" fill="#bcdcd2" opacity=".7"/><g fill="#7fae9e"><circle cx="118" cy="98" r="16"/><path d="M92,158 Q92,124 118,124 Q144,124 144,158Z"/></g><g fill="#2f6b45"><circle cx="196" cy="78" r="19"/><path d="M162,160 Q162,108 196,108 Q230,108 230,160Z"/></g></svg></div>
+        <div class="ph"><img src="img/field-kaigo.jpg" alt="介護の現場" loading="lazy"></div>
         <div class="bd"><span class="tag">Care</span><h3>介護</h3><p>施設での身体介護・生活支援など。高齢化が進む地域で最も需要が伸びる分野。※訪問系サービスは対象外。</p></div>
       </div>
       <div class="field">
-        <div class="ph"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-label="製造の現場"><rect width="320" height="180" fill="#e6f0f2"/><path d="M0,70 L40,50 L80,70 L120,50 L160,70 L200,50 L240,70 L280,50 L320,70 L320,86 L0,86Z" fill="#a9cdd2" opacity=".55"/><path d="M0,146 Q160,132 320,146 L320,180 L0,180Z" fill="#b3d2d6" opacity=".7"/><g fill="#5b93a0"><circle cx="150" cy="104" r="17"/><path d="M122,160 Q122,124 150,124 Q178,124 178,160Z"/></g></svg></div>
+        <div class="ph"><img src="img/field-seizo.jpg" alt="工業製品製造の現場" loading="lazy"></div>
         <div class="bd"><span class="tag">Manufacturing</span><h3>工業製品製造業</h3><p>電子機器の組立・検査、機械金属加工など。既存の派遣先ネットワークと直結する得意分野。</p></div>
       </div>
       <div class="field">
-        <div class="ph"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-label="食品製造の現場"><rect width="320" height="180" fill="#eef2e6"/><path d="M0,140 Q160,126 320,140 L320,180 L0,180Z" fill="#cadcb6" opacity=".7"/><g fill="#8aa15f"><circle cx="132" cy="100" r="16"/><path d="M106,158 Q106,124 132,124 Q158,124 158,158Z"/></g><g fill="#5f7a3f"><circle cx="204" cy="92" r="17"/><path d="M176,158 Q176,120 204,120 Q232,120 232,158Z"/></g></svg></div>
+        <div class="ph"><img src="img/field-shokuhin.jpg" alt="食品製造の現場" loading="lazy"></div>
         <div class="bd"><span class="tag">Food</span><h3>飲食料品製造業</h3><p>惣菜・食品・医療食などの製造・包装・検査。地域の食品工場での受け入れ実務に対応。</p></div>
       </div>
     </div>

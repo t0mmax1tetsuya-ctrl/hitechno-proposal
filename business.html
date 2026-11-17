@@ -66,7 +66,7 @@
   .trust .t b{font-family:"Archivo",sans-serif;font-size:14px;color:var(--navy-d)}
   .trust .t span{font-size:11px;color:var(--muted)}
   .hero-photo{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);aspect-ratio:16/11}
-  .hero-photo svg{display:block;width:100%;height:100%;object-fit:cover}
+  .hero-photo svg,.hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
   .hero-photo .cap{position:absolute;left:12px;bottom:12px;background:rgba(15,47,79,.55);color:#fff;font-size:11px;font-weight:700;padding:4px 11px;border-radius:8px}
 
   /* section shell */
@@ -200,7 +200,7 @@
   }
 </style>
 
-<div class="demo-flag">これは提案用の完成見本です（写真はプレースホルダー・実制作時に撮影／素材へ差し替え）</div>
+<div class="demo-flag">これは提案用の完成見本です（写真はイメージ・実制作時に差し替え可）</div>
 <nav class="pkgnav" aria-label="提案ページ切り替え">
   <span class="pk-lbl">提案デモ</span>
   <a href="index.html">表紙</a>
@@ -241,15 +241,8 @@
       </div>
     </div>
     <div class="hero-photo">
-      <svg viewBox="0 0 520 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="担当者と企業が相談する様子">
-        <defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f8"/><stop offset="1" stop-color="#c2d7ea"/></linearGradient></defs>
-        <rect width="520" height="440" fill="url(#hg)"/>
-        <path d="M0,340 Q260,308 520,340 L520,440 L0,440Z" fill="#a7c5e0" opacity=".6"/>
-        <rect x="96" y="348" width="330" height="22" rx="8" fill="#7ea7cd" opacity=".7"/>
-        <g fill="#5a86ab"><circle cx="150" cy="210" r="42"/><path d="M78,352 Q78,258 150,258 Q222,258 222,352Z"/></g>
-        <g fill="#1f4e79"><circle cx="372" cy="222" r="46"/><path d="M296,356 Q296,252 372,252 Q448,252 448,356Z"/></g>
-      </svg>
-      <span class="cap">実写：担当者との相談風景</span>
+      <img src="img/hero-business.jpg" alt="担当者と企業の相談風景">
+      <span class="cap">※イメージ写真</span>
     </div>
   </div>
 </div>
